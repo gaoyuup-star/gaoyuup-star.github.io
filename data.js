@@ -1042,7 +1042,7 @@ const CASE_STUDIES = [
       "marks"
     ],
     "featured": false,
-    "cover": "assets/wu-renders/cover.webp",
+    "cover": "assets/wu-renders/cover-five-proposal.webp",
     "coverMode": "cover",
     "coverBg": "#171615",
     "title": {
