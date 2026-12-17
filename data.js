@@ -1050,8 +1050,8 @@ const CASE_STUDIES = [
       "en": "WU — Buddhist Scripture Collectible Cards"
     },
     "subtitle": {
-      "zh": "五档稀有度、双语排版与特种印刷工艺渲染",
-      "en": "Five rarity tiers, bilingual typography & specialty finish renders"
+      "zh": "从佛教文献与图像考据，到五档收藏卡设计与印刷工艺交付",
+      "en": "From Buddhist textual and visual research to a five-tier card system and print production"
     },
     "client": {
       "en": "Selected Cultural, Institutional & Commercial Commissions",
@@ -1062,12 +1062,12 @@ const CASE_STUDIES = [
       "en": "Cultural Collectibles / Specialty Printing / Packaging"
     },
     "scope": {
-      "zh": "卡框与双语排版 · 特种印刷工艺设计 · 角色 IP 与包装",
-      "en": "Frame System & Bilingual Layout · Specialty Finishes · Character IP & Packaging"
+      "zh": "项目策划 · 文献与图像考据 · 美术指导 · 卡面设计 · 印刷工艺与印前交付",
+      "en": "Project planning · Textual and visual research · Art direction · Card design · Print finishes and prepress delivery"
     },
     "deliverables": {
-      "zh": "五档牌面与效果渲染、角色 IP 与商业包装案例",
-      "en": "Five Card Tiers and Finish Renders, Character IP and Commercial Packaging"
+      "zh": "五档双语卡面设计系统、工艺分版与印前交付文件",
+      "en": "A five-tier bilingual card system, specialty-finish separations, and prepress files"
     },
     "tags": {
       "en": [
@@ -1082,26 +1082,26 @@ const CASE_STUDIES = [
       ]
     },
     "challenge": {
-      "zh": "在 63 × 88 mm 的卡面上，同时呈现叙事插画、中英经文、出处和编号。五档必须一眼能分辨，却不能因为装饰变多而挤压画面。",
-      "en": "A 63 × 88 mm face has to hold narrative art, bilingual scripture, source credit and numbering. Five rarities must read at a glance without crowding the artwork."
+      "zh": "这套牌要在 63 × 88 毫米里讲清一个佛教故事：读者先看见人物和场景，再读到经文及出处。五档牌既要一眼可辨，放在一起又必须让人看出是同一个系列。",
+      "en": "Each 63 × 88 mm card had to tell a Buddhist story: the scene draws the reader in, then the scripture and its source give it context. The five rarities needed distinct identities while still reading as one collection."
     },
     "strategy": {
-      "zh": "C、U、R 用青铜、古银与金色框体区分；SR、WR 去掉外框，让插画铺满卡面。英文经文排两行，中文、出处和页脚各有固定位置。卡面由原画、框体、局部渐变与文字逐层拼贴，不整张重绘。",
-      "en": "Bronze, antique silver and gold frames distinguish C, U and R; SR and WR give the full card to the illustration. English scripture runs over two lines, with dedicated positions for Chinese, source and footer. Original artwork, frame, gradients and type are composited as separate layers."
+      "zh": "我从项目策划开始负责：梳理题材与叙事，核对经文出处和图像传统，据此确定美术方向；再把五档稀有度、中英文字层级、卡框和编号做成一套统一的设计。前三档用金属框区分，SR 与 WR 让插画铺满牌面，把视觉重心还给画本身。",
+      "en": "I led the project from the outset: defining the themes and narrative, checking scripture sources and iconographic traditions, and translating that research into the art direction. I then designed the five rarity tiers, bilingual typography, frames and numbering as one system. The first three tiers are differentiated by their metal frames; SR and WR give the artwork the full face of the card."
     },
     "outcome": {
-      "zh": "五张效果图展示从带框牌面到满幅插画的层级变化。观音 WR 的工艺设计包括香槟金箔、珠光和透明厚版 UV。图为效果渲染，不是量产实拍。",
-      "en": "Five renders show the progression from framed layouts to full-bleed artwork. Guanyin WR combines champagne foil, pearlescence and clear raised UV. These are visualizations, not photographs of production cards."
+      "zh": "我把同一套设计一路做到印刷工艺与印前交付：确定各档牌面的制作要求，并为重点牌面规划金箔、珠光和透明厚版 UV 的位置与分版，让审美决定能够落到具体工序。",
+      "en": "I carried the design through print specifications, specialty-finish separations and prepress delivery. For key cards, I mapped foil, pearlescence and clear raised UV to specific areas so the visual intent translated into production instructions."
     },
     "chapters": [
       {
         "heading": {
-          "zh": "01 / 《悟 WU》五档卡牌渲染",
-          "en": "01 / WU Collectibles — Five Rarity Tiers"
+          "zh": "01 / 《悟 WU》五档牌面与工艺",
+          "en": "01 / WU Collectibles — Rarity System & Print Finishes"
         },
         "text": {
-          "zh": "从青铜、古银和金色框体，到无框的 SR 与 WR。下方五张为同一套卡牌的工艺效果渲染。",
-          "en": "Bronze, antique silver and gold frames give way to the borderless SR and WR designs. These five renders present the same card system across every rarity."
+          "zh": "从青铜、古银、金色的完整框体，到 SR 与 WR 的满幅画面，五档逐步让位于插画。大悲观音 WR 用香槟金箔勾勒头光、珠光铺陈光背，透明厚版 UV 则落在冠珠、眉心饰物与甘露点；莲花和中文经文另设烫金。",
+          "en": "The system opens up from bronze, antique-silver and gold frames to full-bleed artwork on SR and WR. On Guanyin WR, champagne foil traces the halo, pearlescence fills its field, and clear raised UV picks out crown beads, the brow ornament and droplets. The lotus and Chinese scripture are specified for foil separately."
         },
         "layout": "wu-renders",
         "images": [
