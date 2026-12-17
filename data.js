@@ -521,521 +521,8 @@ const CASE_STUDIES = [
     ]
   },
   {
-    id: "yuma-campus-wayfinding",
-    number: "03",
-    year: "2025 — 2026",
-    categories: ["wayfinding", "identity"],
-    featured: true,
-    cover: "assets/wf_built_01_gate.jpg",
-    coverMode: "cover",
-    coverBg: "#E6E8E4",
-    title: {
-      en: "YUMA Campus — Wayfinding & Shop-Floor Visual System",
-      zh: "玉马科技 — 厂区四级导视与车间目视化系统"
-    },
-    subtitle: {
-      en: "Built Environmental Graphic System · 10+ Buildings Coded & Installed May 2026",
-      zh: "十余栋建筑工业园区寻路体系 · 建筑编码、四级标牌与车间目视化（已落地）"
-    },
-    client: {
-      en: "Shandong Yuma Sun-shading Technology Corp., Ltd.",
-      zh: "山东玉马遮阳科技股份有限公司"
-    },
-    industry: {
-      en: "Publicly Listed Functional Textile Manufacturer",
-      zh: "上市功能性遮阳材料制造企业"
-    },
-    scope: {
-      en: "Flow Analysis · Building Coding · 4-Level Signage · Shop-Floor Visuals · On-Site Sign-Off",
-      zh: "人流分析 · 建筑编码 · 四级导视标牌 · 车间目视化 · 制作落地验收"
-    },
-    deliverables: {
-      en: "Campus M/A Coding System, L1–L4 Sign Family Fabrication Drawings, Lawn Sculpture, Workshop Culture & Board System",
-      zh: "M/A 建筑编码总图、L1–L4 四级标牌生产完稿、草坪立体标识、车间文化墙与看板体系"
-    },
-    tags: {
-      en: ["Wayfinding", "Environmental", "Built 2026"],
-      zh: ["导视系统", "空间目视化", "已落地"]
-    },
-    challenge: {
-      en: "Spanning more than ten production and office buildings, the YUMA manufacturing campus had expanded organically over decades — leaving visiting clients, logistics drivers, and new hires relying on verbal directions, while interior workshop boards lacked visual cohesion.",
-      zh: "玉马科技厂区拥有十余栋生产与办公建筑，随业务扩张访客、货运司机与新员工长期依赖口头问路；同时车间内部看板、制度牌与文化墙各自为政，缺乏与上市制造企业相匹配的现代工业秩序。"
-    },
-    strategy: {
-      en: "Design began with circulation mapping from both campus gates down to every floor and room. I coded every structure by function — M (Manufacturing, M1–M14) and A (Administration, A1–A4) — turning alphanumeric codes into the shared language across all four signage tiers. Every exterior totem shares one Swiss-grid architecture: architectural light-grey panels, white information fields, a signal-yellow utility band, and locked code positions; indoors, workshop walls and boards unify under one warm terracotta-brown header system.",
-      zh: "设计从全厂人车动线分析切入，将“入口→道路→楼栋→房间”拆解为清晰的四级信息层级；以功能建立全厂通用语言——M 代表生产区（M1–M14）、A 代表办公区（A1–A4）。室外四级标牌严格共用浅灰板面、白色信息区与黄色警示窄带，编号坐标绝对锁定；室内车间目视化则以统一褐色版头与标准栏宽收束看板、文化墙与安全提示。"
-    },
-    outcome: {
-      en: "Independently designed from circulation audit through fabrication drawings and on-site installation supervision. Completed and installed campus-wide in May 2026 — transforming daily logistics navigation, visitor reception, and shop-floor visual discipline.",
-      zh: "从前期人流调研、建筑编码、四级标牌结构规范到对接制作与现场质量验收全流程独立交付，已于 2026 年 5 月全面安装落地，显著提升厂区寻路效率与上市企业现场形象。"
-    },
-    chapters: [
-      {
-        heading: { en: "01 / Built Campus Installation (May 2026)", zh: "01 / 厂区实景落地（2026 年 5 月）" },
-        text: {
-          en: "Photographed in visitor arrival sequence after full fabrication and installation: main gate overall campus map totem, sculptural lawn identity, primary and secondary road junction directionals, and high-visibility logistics loading bays.",
-          zh: "全部标牌已于 2026 年 5 月制作安装完成。实景摄影按访客与货运车辆的行进动线依次展开：主入口总平面导视牌、草坪立体标识、道路主次节点方向牌及车间卸货通道口编号。"
-        },
-        layout: "hero-then-grid",
-        images: [
-          { src: "assets/wf_built_01_gate.jpg", caption: { en: "01 — Main Gate · L1 Overall Campus Map Totem (Built)", zh: "01 — 主入口 · 一级厂区总平面导视牌实景" } },
-          { src: "assets/wf_built_02_lawn.jpg", caption: { en: "02 — Central Lawn · 3D Architectural YUMA Lettering", zh: "02 — 厂区草坪 · 立体品牌标识实景" } },
-          { src: "assets/wf_built_03_junction.jpg", caption: { en: "03 — Road Junction · L2 Directional Totem & Visitor Rules", zh: "03 — 道路节点 · 二级方向指示牌与访客须知" } },
-          { src: "assets/wf_built_04_building.jpg", caption: { en: "04 — Campus Node · L2 Directional Totem with Orientation Map", zh: "04 — 园区交叉口 · 二级方向牌与总图索引" } },
-          { src: "assets/wf_built_05_detail.jpg", caption: { en: "05 — Logistics Bay · High-Contrast Loading Dock Signage", zh: "05 — 生产车间 · 车辆通道与卸货门编号实景" } }
-        ]
-      },
-      {
-        heading: { en: "02 / Circulation Audit, M/A Coding & Sign Family", zh: "02 / 人流分析、M/A 编码与标牌家族架构" },
-        text: {
-          en: "Before shaping any hardware, I established the logical spine: four-tier decision points from two gates, the M/A functional campus master plan, and a unified visual grid locking typography, arrows, and color coding across every scale.",
-          zh: "秩序先于造型：先完成双入口四级寻路逻辑推演与 M/A 功能建筑编码总图，再由总图衍生出一级至四级标牌共享的版面模数、色带规则与编号坐标。"
-        },
-        layout: "hero-then-grid",
-        images: [
-          { src: "assets/wf_sys_03_family.jpg", caption: { en: "06 — Unified Sign Family · L1 Site Map / L2 Directional / L3 Directory / L4 Door", zh: "06 — 四级标牌家族总览 · 统一版式模数与色带规范" } },
-          { src: "assets/wf_sys_01_flow.jpg", caption: { en: "07 — Circulation & Flow Analysis · Four Information Tiers", zh: "07 — 人流分析 · 从双入口到房间的四级信息拆解" } },
-          { src: "assets/wf_sys_02_sitemap.jpg", caption: { en: "08 — Campus Master Plan · M (Manufacturing) & A (Admin) Coding", zh: "08 — 厂区总平面图 · M 生产区 / A 办公区编码体系" } }
-        ]
-      },
-      {
-        heading: { en: "03 / Four-Level Signage System Specification", zh: "03 / 四级标牌系统视觉规范" },
-        text: {
-          en: "Each tier answers one exact navigational question: Level 1 orients at campus gates; Level 2 directs vehicles and pedestrians at junctions; Level 3 indexes floors at building entries and lift lobbies; Level 4 identifies rooms and shared facilities.",
-          zh: "每一级标牌只解决当前节点的精准决策：一级在入口建立全局认知，二级在岔口明确方向，三级在楼栋与电梯厅索引楼层部门，四级落实到具体门牌与公共设施。"
-        },
-        layout: "hero-then-grid",
-        images: [
-          { src: "assets/wf_sys_04_l1.jpg", caption: { en: "09 — Level 1 · Campus Overall Map Sign Specification", zh: "09 — 一级标牌 · 厂区总平面导视牌规范" } },
-          { src: "assets/wf_sys_05_l2.jpg", caption: { en: "10 — Level 2 · Roadway Directional Totem", zh: "10 — 二级标牌 · 道路节点方向指示牌" } },
-          { src: "assets/wf_sys_06_l3_bldg.jpg", caption: { en: "11 — Level 3 · Building Entrance & Floor Index", zh: "11 — 三级标牌 · 楼栋入口与楼层索引" } },
-          { src: "assets/wf_sys_07_l3_lift.jpg", caption: { en: "12 — Level 3 · Elevator Lobby Directory", zh: "12 — 三级标牌 · 电梯厅楼层索引牌" } },
-          { src: "assets/wf_sys_08_l4_door.jpg", caption: { en: "13 — Level 4 · Room Plaques & Shared Facilities", zh: "13 — 四级标牌 · 房间门牌与公共设施标识" } }
-        ]
-      },
-      {
-        heading: { en: "04 / Shop-Floor Visual Management System", zh: "04 / 车间内部目视化管理系统" },
-        text: {
-          en: "Extending the system inside production workshops: corporate culture walls, department bulletin boards, regulation plaques, and safety counters share one disciplined brown header and modular column grid — replacing ad-hoc postings with lasting visual order.",
-          zh: "导视系统的第二篇章深入生产车间内部：将企业文化墙、部门公告栏、管理看板与安全提示统一纳入同一套褐色版头与标准栏宽，让零散张贴物回归整洁高效的目视化体系。"
-        },
-        layout: "hero-then-grid",
-        images: [
-          { src: "assets/wf_shop_01_culture.jpg", caption: { en: "14 — Workshop Corporate Culture & Bulletin Wall · Spatial View", zh: "14 — 车间企业文化墙与公告栏 · 空间应用效果" } },
-          { src: "assets/wf_shop_02_board.jpg", caption: { en: "15 — Production Management & Safety Visual Board", zh: "15 — 车间生产管理与安全看板效果" } },
-          { src: "assets/wf_shop_03_elevation.jpg", caption: { en: "16 — Modular Culture Wall Elevation & Grid Breakdown", zh: "16 — 车间文化墙标准展开图与版面网格" } }
-        ]
-      }
-    ]
-  },
-  {
-    id: "yuma-engineering-brochure",
-    number: "04",
-    year: "2026",
-    categories: ["editorial"],
-    featured: true,
-    cover: "assets/eng_01_intro.jpg",
-    coverMode: "contain",
-    coverBg: "#000000",
-    title: {
-      en: "YUMA Architectural — Solar Shading Engineering Monograph",
-      zh: "玉马遮阳 — 建筑工程遮阳面料专题画册"
-    },
-    subtitle: {
-      en: "Architectural Specifier Publication · Thermal Data, Global Landmarks & Fabric Selection Guide",
-      zh: "面向建筑师与工程方的专业出版物 · 热能数据可视化、世界地标与选型指南"
-    },
-    client: {
-      en: "Shandong Yuma Sun-shading Technology Corp., Ltd.",
-      zh: "山东玉马遮阳科技股份有限公司"
-    },
-    industry: {
-      en: "Architectural Materials & Green Building",
-      zh: "建筑遮阳材料与绿色节能建筑"
-    },
-    scope: {
-      en: "Editorial Concept · Architectural Layout · Technical Data Tables · Specifier Guide",
-      zh: "专题策展 · 建筑杂志级版式 · 节能数据可视化 · 面料选型指南"
-    },
-    deliverables: {
-      en: "4-Part Engineering Editorial Brochure (27+ Spreads), SHGC/ROI Charts, Global Openness Map",
-      zh: "四大篇章建筑工程画册（27+ 跨页）、SHGC/能耗对照图表、全球气候开孔率选型图谱"
-    },
-    tags: {
-      en: ["Editorial & Print", "Architecture", "Data Design"],
-      zh: ["建筑画册", "数据排版", "选型指南"]
-    },
-    challenge: {
-      en: "Architects, curtain-wall consultants, and commercial developers rarely read conventional manufacturer catalogs. YUMA needed an editorial-grade engineering publication that speaks the language of architecture — proving the thermal, economic, acoustic, and aesthetic value of solar shading fabrics with authoritative data.",
-      zh: "建筑设计师、幕墙顾问与商业地产开发商对传统工厂型样本并不买账。玉马需要一本具备建筑专著质感的工程画册，以权威建筑物理数据（SHGC、制冷负荷、吸音系数、全球防火认证）证明遮阳面料的系统价值。"
-    },
-    strategy: {
-      en: "I structured the monograph around one thesis: 'Why every great building must learn to control light.' High-contrast black photographic dividers slice cleanly into crisp white Swiss data spreads — contrasting SHGC (0.87 → 0.16) and cooling loads (180W/m² → 33W/m²) in razor-sharp tabular typography, paired with global architectural icons (Institut du Monde Arabe, Al Bahar Towers) and a latitude-based openness selection guide.",
-      zh: "全书以“为什么一座伟大的建筑必须学会控制光”为叙事主轴。以高反差建筑光影黑页作为四大篇章分割，切换至极简白底瑞士数据跨页——清晰对比 SHGC（0.87 降至 0.16）与制冷负荷（180W/m² 降至 33W/m²），串联巴黎阿拉伯世界研究所、阿布扎比阿尔巴哈塔等世界地标案例，并构建全球气候带开孔率选型图谱。"
-    },
-    outcome: {
-      en: "Created a flagship B2B architectural specifier tool spanning four chapters (Six Architectural Values, Global Landmarks, Fabric Selection Guide, Global Fire & Aging Certifications) that elevates YUMA from fabric supplier to architectural daylighting partner.",
-      zh: "打造出覆盖“六大建筑价值—世界地标—主流面料甄选指南—全球防火与耐候认证”四大篇章的高端工程画册，助力玉马从材料制造商向建筑控光解决方案伙伴完成品牌跃迁。"
-    },
-    chapters: [
-      {
-        heading: { en: "01 / Opening Thesis & Thermal / Economic Proof", zh: "01 / 建筑控光宣言与热能/经济数据论证" },
-        text: {
-          en: "Bold architectural photography meets razor-sharp Swiss tabular hierarchy: thermal radiation interception (SHGC), HVAC cooling load reduction, and lifecycle payback metrics.",
-          zh: "以高反差建筑玻璃幕墙视觉切入“什么是遮阳面料”，继而通过精准的数据表格可视化呈现 SHGC 太阳得热系数、单位制冷负荷降幅与 REHVA 节能回本周期。"
-        },
-        layout: "wide-stack",
-        images: [
-          { src: "assets/eng_01_intro.jpg", caption: { en: "01 — Opening Spread · What is Solar Shading Fabric?", zh: "01 — 开篇跨页 · 什么是遮阳面料" } },
-          { src: "assets/eng_02_part01.jpg", caption: { en: "02 — Part 01 Divider · Six Values of Shading in Architecture", zh: "02 — 第一篇章扉页 · 遮阳之于建筑的六大价值" } },
-          { src: "assets/eng_03_thermal.jpg", caption: { en: "03 — Chapter 01 Thermal · SHGC Interception Comparison", zh: "03 — 热能篇 · 围护体系 SHGC 综合对比" } },
-          { src: "assets/eng_04_cooling.jpg", caption: { en: "04 — Cooling Load Reduction (180W/m² → 33W/m²)", zh: "04 — 降低制冷负荷 · 单位面积冷负荷量化对比" } },
-          { src: "assets/eng_05_economics.jpg", caption: { en: "05 — Chapter 02 Economics · Energy Investment Payback", zh: "05 — 经济篇 · 节能投资与维护周期测算" } }
-        ]
-      },
-      {
-        heading: { en: "02 / Space, Acoustics & Global Architectural Icons", zh: "02 / 景观溢价、声环境美学与世界建筑地标" },
-        text: {
-          en: "Moving beyond energy metrics into spatial quality: preserving panoramic view premiums, acoustic absorption (NRC), interior atmosphere, and benchmark facade studies in Paris and Abu Dhabi.",
-          zh: "从能耗数据延伸至空间体验：阐释高端酒店的“景观溢价”透视能力、多孔织物的声学吸音表现，并深度解析让·努维尔阿拉伯世界研究所与阿布扎比阿尔巴哈塔的控光哲学。"
-        },
-        layout: "wide-stack",
-        images: [
-          { src: "assets/eng_06_view.jpg", caption: { en: "06 — Preserving Panoramic View Value in Hospitality Spaces", zh: "06 — 透景能力与高端空间“景观溢价”" } },
-          { src: "assets/eng_07_acoustics.jpg", caption: { en: "07 — Chapters 05 & 06 · Acoustic Comfort & Spatial Aesthetics", zh: "07 — 声环境篇与美学篇 · NRC 吸音指标与室内光影气质" } },
-          { src: "assets/eng_08_landmark_paris.jpg", caption: { en: "08 — Architectural Reference · Institut du Monde Arabe, Paris", zh: "08 — 建筑参考 · 巴黎阿拉伯世界研究所" } },
-          { src: "assets/eng_09_landmark_abudhabi.jpg", caption: { en: "09 — Architectural Reference · Al Bahar Towers, Abu Dhabi", zh: "09 — 建筑参考 · 阿布扎比阿尔巴哈塔" } }
-        ]
-      },
-      {
-        heading: { en: "03 / Fabric Selection System & Global Certifications", zh: "03 / 面料甄选系统与全球权威认证矩阵" },
-        text: {
-          en: "Practical specifier tools: magnified weave structures and specs for Sun Screen & Shangri-La fabrics, a global climate-zone & building-orientation openness guide, and international fire-retardancy compliance (M1, EN13773, NFPA701, CAN/ULC-S109).",
-          zh: "为工程选型提供直接工具：阳光面料与香格里拉面料的微观织纹与参数卡、结合全球纬度气候带与建筑朝向的开孔率指南针图谱，以及法标/欧标/美标/加标全系防火耐候认证表。"
-        },
-        layout: "wide-stack",
-        images: [
-          { src: "assets/eng_10_part03.jpg", caption: { en: "10 — Part 03 Divider · Precision Fabric Selection Guide", zh: "10 — 第三篇章扉页 · 精织控光面料甄选指南" } },
-          { src: "assets/eng_11_sunscreen.jpg", caption: { en: "11 — Sun Screen Fabric · Spec Sheet & Weave Diagram", zh: "11 — 阳光面料 · 规格参数、织纹结构与应用场景" } },
-          { src: "assets/eng_12_shangrila.jpg", caption: { en: "12 — Shangri-La Fabric · Structural Cross-Section & Interiors", zh: "12 — 香格里拉面料 · 结构示意与高端人居场景" } },
-          { src: "assets/eng_13_openness_map.jpg", caption: { en: "13 — Color Reflectance & Global Openness Factor Orientation Guide", zh: "13 — 颜色选型与全球气候带/建筑朝向开孔率指南" } },
-          { src: "assets/eng_14_certifications.jpg", caption: { en: "14 — Global Fire Safety Standards & Extreme Climate Durability", zh: "14 — 全球防火认证测试矩阵与极端环境耐候实证" } }
-        ]
-      }
-    ]
-  },
-  {
-    id: "juyao-packaging-identity",
-    number: "05",
-    year: "2026",
-    categories: ["identity", "marks"],
-    featured: true,
-    cover: "assets/jb_mock.jpg",
-    coverMode: "cover",
-    coverBg: "#E9EDF5",
-    title: {
-      en: "Weifang Juyao Packaging — Brand Identity System",
-      zh: "潍坊巨耀包装 — 品牌标志与视觉识别系统"
-    },
-    subtitle: {
-      en: "Interlocking JU Monogram · Geometric Pattern System & Embossed Stationery",
-      zh: "J + U 正负形互锁标志 · 连续辅助纹样与压凹办公包装延展"
-    },
-    client: {
-      en: "Weifang Juyao Packaging Co., Ltd.",
-      zh: "潍坊巨耀包装有限公司"
-    },
-    industry: {
-      en: "Industrial Packaging & Precision Manufacturing",
-      zh: "工业包装与精密制造"
-    },
-    scope: {
-      en: "Brand Strategy · Monogram Mark · Pattern System · Stationery & Packaging Mockups",
-      zh: "标志策略 · 字母正负形标志 · 辅助纹样 · 办公物料与包装应用"
-    },
-    deliverables: {
-      en: "JU Interlocking Monogram, Bilingual Lockups, Repeating Brand Pattern, Embossed Stationery Suite",
-      zh: "JU 互锁主标志、中英标准组合、连续辅助纹样与全套压凹办公包装延展"
-    },
-    tags: {
-      en: ["Brand Identity", "Logo Design", "Packaging"],
-      zh: ["品牌标志", "视觉识别", "包装制造"]
-    },
-    challenge: {
-      en: "Industrial packaging manufacturers frequently suffer from dated, generic emblems that fail to signal precision or modern supply-chain reliability. Juyao needed a distinctive, internationally legible visual identity capable of standing out cleanly on cartons, seals, embossed stationery, and corporate touchpoints.",
-      zh: "传统工业包装企业普遍面临视觉陈旧、同质化严重的问题。巨耀包装希望通过一套兼具国际识别度与工业精密感的全新标志及视觉识别体系，在礼盒压凹、企业办公物料与品牌传播中建立鲜明辨识度。"
-    },
-    strategy: {
-      en: "Built around the pinyin initials J and U interlocked in crisp figure-ground harmony: the inner curve evokes bending, folding, and protective wrapping, while the sharp right-angled notch on the left recalls precision die-cutting and alignment. Rendered in high-conviction cobalt blue, the mark repeats effortlessly into architectural surface patterns.",
-      zh: "从“巨耀”拼音首字母 J 与 U 切入，以极简正负形实现精密互锁：内弯弧度象征包装的折弯、包覆与稳固承托，左侧直角切口呼应精密切割与对位基准；配以高饱和钴蓝主色，图形既可独立成章，也能延展为连续几何辅助纹样。"
-    },
-    outcome: {
-      en: "Stress-tested across reversed-out scales, multi-lockup grids, repeating brand patterns, blind-debossed notebooks, envelopes, and carrier bags — delivering a timeless, production-ready industrial packaging identity.",
-      zh: "完整验证了反白缩放、标准组合、连续纹样以及压凹笔记本、信封、礼盒与手提袋等真实物料的落地效果，建立起克制而极具辨识度的现代包装品牌资产。"
-    },
-    chapters: [
-      {
-        heading: { en: "01 / Interlocking JU Monogram & System Rules", zh: "01 / J + U 字母正负形标志与推导规范" },
-        text: {
-          en: "Latin initials J and U lock together as figure and ground — uniting folding curvature with right-angled cutting precision across primary lockups, reversed applications, and modular variants.",
-          zh: "将拼音首字母 J 与 U 做正负形咬合，兼顾包覆弧度与精密切角；系统覆盖主标志组合、JU + yao 字标推导、反白大尺度块面与图形变体测试。"
-        },
-        layout: "grid-2",
-        images: [
-          { src: "assets/jb_logo.jpg", caption: { en: "01 — Primary JU Monogram Mark", zh: "01 — 主标志规范" } },
-          { src: "assets/jb_juyao.jpg", caption: { en: "02 — Derivation · JU + yao Wordmark", zh: "02 — 字母推导 · JU + yao 组合" } },
-          { src: "assets/jb_block.jpg", caption: { en: "03 — Reversed & High-Contrast Scale", zh: "03 — 反白与高对比视觉块面" } },
-          { src: "assets/jb_vars.jpg", caption: { en: "04 — Symbol Variations & Grid Behavior", zh: "04 — 图形变体与模块测试" } }
-        ]
-      },
-      {
-        heading: { en: "02 / Pattern System & Corporate Stationery", zh: "02 / 辅助纹样与企业办公包装延展" },
-        text: {
-          en: "The symbol scales into repeating geometric patterns or stands cleanly on blind-debossed notebooks, rigid boxes, envelopes, and stationery suites.",
-          zh: "核心图形可阵列排布为品牌专属辅助纹样，或作为独立印记落于压凹硬壳笔记本、礼盒、信封与全套企业办公物料之中。"
-        },
-        layout: "grid-2",
-        images: [
-          { src: "assets/jb_slogan.jpg", caption: { en: "05 — Chinese Brand Lockup & Typography", zh: "05 — 中文品牌组合与字体应用" } },
-          { src: "assets/jb_pattern.jpg", caption: { en: "06 — Repeating Geometric Pattern System", zh: "06 — 连续几何辅助纹样系统" } },
-          { src: "assets/jb_mock.jpg", caption: { en: "07 — Embossed Stationery & Packaging Suite I", zh: "07 — 压凹办公礼盒与信封物料 I" } },
-          { src: "assets/jm3c.jpg", caption: { en: "08 — Corporate Stationery & Applications II", zh: "08 — 企业办公与包装应用 II" } }
-        ]
-      }
-    ]
-  },
-  {
-    id: "yuma-35th-anniversary",
-    number: "06",
-    year: "2026",
-    categories: ["identity", "marks"],
-    featured: false,
-    cover: "assets/s3_image19.jpg",
-    coverMode: "contain",
-    coverBg: "#9B0C13",
-    title: {
-      en: "YUMA 35th Anniversary — Commemorative Identity System",
-      zh: "玉马科技 — 起源 35 周年暨上市 5 周年标识系统"
-    },
-    subtitle: {
-      en: "Woven Textile Numerals · 1991–2026 Milestone Mark & Executive Packaging",
-      zh: "织物经纬线条数字结构 · 1991–2026 庆典标志与礼盒延展"
-    },
-    client: {
-      en: "Shandong Yuma Sun-shading Technology Corp., Ltd.",
-      zh: "山东玉马遮阳科技股份有限公司"
-    },
-    industry: {
-      en: "Functional Sun-Shading Textiles (Publicly Listed)",
-      zh: "功能性遮阳新材料（上市企业）"
-    },
-    scope: {
-      en: "Anniversary Mark · Key Visual Banner · Packaging & Merchandise",
-      zh: "周年庆典主标 · 主视觉横幅 · 手提袋与定制礼盒"
-    },
-    deliverables: {
-      en: "Metallic Commemorative Mark, Key Visual Banner, Carrier Bag, Executive Gift Box",
-      zh: "周年金属立体标识、庆典主视觉横幅、定制手提袋与高管礼盒"
-    },
-    tags: {
-      en: ["Marks & Collateral", "Brand Identity", "Packaging"],
-      zh: ["周年标识", "庆典视觉", "礼盒包装"]
-    },
-    challenge: {
-      en: "Celebrating both 35 years since founding (1991) and the 5th anniversary of its Shenzhen Stock Exchange listing, YUMA needed a dignified commemorative mark rooted in its actual craft rather than generic festive clichés.",
-      zh: "值玉马起源 35 周年暨深交所上市 5 周年双节点，企业需要一枚摆脱俗套节庆感、真正根植于遮阳织造本业且具备上市企业厚重格局的纪念标识系统。"
-    },
-    strategy: {
-      en: "I constructed the numerals '35' from tightly parallel woven lines directly echoing the warp and weft of precision sun-shading fabric. The corporate YUMA wordmark nests seamlessly across the central bridge, anchored by '1991 / 2026' on the left counter, rendered in brushed ceremonial gold over deep vermilion.",
-      zh: "以精密平行的编织线条构筑数字“35”，直接呼应功能性遮阳面料的经纬织造工艺；品牌字标 YUMA 嵌入数字腰部形成视觉枢纽，左侧嵌入 1991—2026 纪年刻度，以拉丝金配深红礼仪配色呈现。"
-    },
-    outcome: {
-      en: "Unified the company's 2026 anniversary visual identity across ceremony backdrops, custom carrier bags, and executive gift boxes — maintaining crisp legibility across foil stamping, print, and large-scale display.",
-      zh: "全面统一 2026 周年庆典的视觉表达，顺畅延展至主背景墙、定制手提袋及纪念礼盒，在烫金、印刷与大屏显示下均保持高度锐利。"
-    },
-    chapters: [
-      {
-        heading: { en: "01 / Commemorative Mark & Packaging Extensions", zh: "01 / 纪念标识与庆典包装延展" },
-        text: {
-          en: "Parallel line weights are calibrated to hold crisp optical spacing across ceremonial banners, foil-stamped carrier bags, and executive gift packaging.",
-          zh: "精密校准平行线槽比例，确保标识在庆典主视觉横幅、烫金手提袋与高管纪念礼盒中均保持清晰锐利的光学节奏。"
-        },
-        layout: "hero-then-grid",
-        images: [
-          { src: "assets/s3_image19.jpg", caption: { en: "01 — Primary Ceremonial Mark & Banner Lockup", zh: "01 — 周年庆典主视觉横幅组合" } },
-          { src: "assets/s3_image22.jpg", caption: { en: "02 — Commemorative Carrier Bag", zh: "02 — 庆典定制手提袋" } },
-          { src: "assets/s3_image23.jpg", caption: { en: "03 — Executive Anniversary Gift Box", zh: "03 — 35 周年定制礼盒包装" } }
-        ]
-      }
-    ]
-  },
-  {
-    id: "yuma-commerce-emblem",
-    number: "07",
-    year: "2025",
-    categories: ["identity", "marks"],
-    featured: false,
-    cover: "assets/sxy.jpg",
-    coverMode: "contain",
-    coverBg: "#FFFFFF",
-    title: {
-      en: "YUMA Institute of Commerce — Institutional Emblem",
-      zh: "玉马商学院 — 院徽与标准识别系统"
-    },
-    subtitle: {
-      en: "Seal-Script Monogram · Bilingual Ring Emblem & Enamel Badge Production",
-      zh: "篆刻“商”字纹章 · 中英双语环形院徽与珐琅徽章落地"
-    },
-    client: {
-      en: "YUMA Institute of Commerce",
-      zh: "玉马商学院"
-    },
-    industry: {
-      en: "Corporate Education & Executive Training",
-      zh: "企业大学与管理培训机构"
-    },
-    scope: {
-      en: "Institutional Emblem · Bilingual Seal · Calligraphic Lockup · Badge Spec",
-      zh: "院徽设计 · 中英双语标准组合 · 徽章与证书规范"
-    },
-    deliverables: {
-      en: "Circular Seal Emblem, Horizontal Document Lockup, Gold-Plated Enamel Lapel Pin Production File",
-      zh: "圆形院徽、横向公文与课件组合标、鎏金珐琅胸章生产规范文件"
-    },
-    tags: {
-      en: ["Brand Identity", "Marks & Collateral", "Emblem"],
-      zh: ["院徽标志", "标志与延展", "机构识别"]
-    },
-    challenge: {
-      en: "Establishing a corporate academy for internal talent cultivation and industry partners required an institutional emblem with academic gravitas, cultural depth, and tactile craftsmanship suitable for certificates and metal lapel pins.",
-      zh: "玉马商学院承担企业内部人才培养与行业交流职能，需要一枚兼具东方人文底蕴与现代学府庄重感的院徽，能够稳健落地于结业证书、教学课件与金属徽章。"
-    },
-    strategy: {
-      en: "The Chinese character 商 (commerce) is carved in balanced seal-script geometry echoing classical bronze vessels and stability, set in a single authoritative vermilion red and encircled by bilingual typography. A horizontal lockup pairs the seal with expressive calligraphic Chinese lettering and refined serif English for official documents.",
-      zh: "将“商”字以均衡稳健的篆刻几何化方式切分重组，形似古鼎与门庭，赋予商道厚重底蕴；以单一朱红铺底、外环中英双语院名。横向标准组合搭配书法体院名与衬线英文，严谨区分徽章印章与公文课件两大使用场景。"
-    },
-    outcome: {
-      en: "Successfully produced as gold-rimmed cloisonné lapel badges and adopted across all YUMA Institute of Commerce diplomas, lecture decks, and executive workshops.",
-      zh: "已实际落地制作鎏金珐琅胸章，并全面应用于玉马商学院毕业证书、课程讲义与高管研修班全套视觉物料。"
-    },
-    chapters: [
-      {
-        heading: { en: "01 / Seal Emblem, Lockup & Metal Fabrication", zh: "01 / 环形院徽、横向组合与金属徽章实景" },
-        text: {
-          en: "Minimal stroke-width tolerances were engineered from the outset so the negative-space seal script casts cleanly at 25mm enamel pin scale without ink bleeding or plating collapse.",
-          zh: "在矢量绘制阶段即严控最小线宽与镂空公差，确保阴刻篆书在 25mm 金属烤漆徽章的微小尺度下依旧线条利落、层次分明。"
-        },
-        layout: "grid-2",
-        images: [
-          { src: "assets/sxy_mark.jpg", caption: { en: "01 — Core Seal-Script Symbol · Spade-Coin Silhouette", zh: "01 — 核心纹章图形 · 布币造型与篆书符号" } },
-          { src: "assets/sxy.jpg", caption: { en: "02 — Horizontal Document Lockup, Circular Seal & Gold-Plated Enamel Badge", zh: "02 — 横向标准组合、圆形院徽与鎏金珐琅徽章成品" } }
-        ]
-      }
-    ]
-  },
-  {
-    id: "yuma-business-card",
-    number: "08",
-    year: "2026",
-    categories: ["digital", "identity"],
-    featured: false,
-    cover: "assets/card_cover.jpg",
-    coverMode: "cover",
-    coverBg: "#F1EFEA",
-    mediaBadge: { en: "▶ 41s Demo", zh: "▶ 41s 演示" },
-    title: {
-      en: "YUMA Digital Business Card — WeChat Mini Program",
-      zh: "玉马科技 — 企业电子名片微信小程序"
-    },
-    subtitle: {
-      en: "UI / UX Design & Full-Stack WeChat Cloud Delivery · Interactive Card, Poster & Approval Flow",
-      zh: "界面设计与全栈小程序开发 · 翻转名片、企业展厅、海报生成与云端审批系统"
-    },
-    client: {
-      en: "Shandong Yuma Sun-shading Technology Corp., Ltd.",
-      zh: "山东玉马遮阳科技股份有限公司"
-    },
-    industry: {
-      en: "Enterprise Digital Touchpoints & B2B Sales Enablement",
-      zh: "企业数字化触点与 B2B 商务拓客工具"
-    },
-    scope: {
-      en: "UI / UX Design · Mini Program Front-End · WeChat Cloud Functions & Admin Review",
-      zh: "UI / UX 界面设计 · 微信小程序前端 · 云函数与管理员审核后台"
-    },
-    deliverables: {
-      en: "Production WeChat Mini Program, Cloud DB & Review Workflow, Dynamic QR Poster Generator",
-      zh: "生产级微信小程序源码、微信云开发员工自助与审核后台、动态专属小程序码海报生成"
-    },
-    tags: {
-      en: ["Digital Product", "UI / UX", "Mini Program"],
-      zh: ["数字产品", "UI / UX", "微信小程序"]
-    },
-    video: {
-      src: "assets/yuma_card_demo.mp4",
-      poster: "assets/card_01_face.jpg",
-      portrait: true,
-      heading: {
-        en: "00 / Live Interactive Walkthrough (41s)",
-        zh: "00 / 实机交互流程演示（41 秒）"
-      },
-      specs: {
-        en: "WECHAT MINI PROGRAM · 41.5s · 60FPS · END-TO-END BUILD",
-        zh: "微信小程序实录 · 41.5 秒 · 60fps · 设计与开发全链路交付"
-      },
-      highlightsTitle: {
-        en: "KEY PRODUCT CAPABILITIES",
-        zh: "核心交互与系统能力"
-      },
-      highlights: {
-        en: [
-          "Tap-to-flip double-sided business card supporting both brand-pattern and portrait-photo backs",
-          "One-tap direct dial, WeChat ID copy, email, campus map navigation, and Save to Phone Contacts",
-          "Integrated mobile brand showcase below the card: company profile, shading categories, milestones & honors",
-          "Self-service employee creation & edit flow backed by WeChat Cloud admin review and diff highlighting",
-          "Automatic generation of per-employee Mini Program QR codes embedded into shareable invitation posters"
-        ],
-        zh: [
-          "轻触翻转双面电子名片：支持员工上传竖版职业照（背面自动重排布局）或保持默认品牌纹样",
-          "客户端高频动作一键直达：一键拨号、复制微信号、发邮件、导航至厂区、存入手机通讯录",
-          "名片下方无缝承接轻量级企业展厅：公司概况、家居/工程遮阳品类、发展历程与荣誉资质",
-          "微信云开发权限闭环：员工自助创建/修改提交，管理员审核通过后对外生效，变更项高亮提示",
-          "审核通过自动签发员工专属小程序码，一键生成高清转发名片海报"
-        ]
-      }
-    },
-    challenge: {
-      en: "Sales executives and trade-show teams frequently exchange paper cards that get misplaced while still needing to introduce YUMA's full product range and credentials on the spot. Meanwhile, HR and brand teams needed strict brand governance so employee-edited contact info never went live unchecked.",
-      zh: "商务团队在展会与拜访中分发传统纸质名片易丢失，且难以随手展示企业产品矩阵与资质背书；同时企业品牌部门希望既能让员工自主维护名片信息，又能确保所有对外展示内容经过审核与视觉统一。"
-    },
-    strategy: {
-      en: "I translated YUMA's tactile print VI into a warm espresso-and-ivory mobile interface. Opening with a physical-feeling flippable card and four circular quick actions, scrolling smoothly unfolds an editorial brand micro-site. Underneath the UI, I engineered a complete WeChat Cloud workflow separating public read-only cards from a gated employee editor and admin review console.",
-      zh: "将玉马平面 VI 的沉稳质感转译至移动端，以深褐渐变与暖象牙白卡片构建高级触感。首屏聚焦可翻转立体名片与四个高频快捷入口，下滑自然承接杂志级企业介绍；底层完整实现了基于微信云开发的员工自助编辑、管理员审批与专属小程序码签发体系。"
-    },
-    outcome: {
-      en: "Designed and coded end-to-end as a deploy-ready WeChat Mini Program with zero third-party SaaS lock-in — turning every employee's WeChat share into a unified, trackable brand touchpoint.",
-      zh: "从视觉规范、交互动效到小程序前端与云函数全链路独立交付，无需依赖第三方付费名片 SaaS，让每一位员工的微信分享都成为统一专业的企业品牌窗口。"
-    },
-    chapters: [
-      {
-        heading: { en: "01 / Core User Journey & Interface Screens", zh: "01 / 核心界面与交互流程" },
-        text: {
-          en: "Four key screens spanning recipient touchpoints and employee self-service: the interactive card face, product category showcase, corporate timeline & certifications, and the structured card-creation form.",
-          zh: "依次呈现客户接收端与员工自助端四个关键界面：立体翻转名片首屏、产品与应用展区、企业发展历程与荣誉资质，以及规范化的「创建我的名片」表单页。"
-        },
-        layout: "phone-grid-4",
-        images: [
-          { src: "assets/card_01_face.jpg", caption: { en: "01 — Interactive Card Face & Quick Actions", zh: "01 — 立体名片正面与快捷操作" } },
-          { src: "assets/card_02_products.jpg", caption: { en: "02 — Products & Shading Applications", zh: "02 — 产品与遮阳应用场景" } },
-          { src: "assets/card_03_history.jpg", caption: { en: "03 — Corporate Timeline & Certifications", zh: "03 — 发展历程与荣誉资质" } },
-          { src: "assets/card_04_create.jpg", caption: { en: "04 — Employee Self-Service Card Editor", zh: "04 — 员工自助创建与审核提交" } }
-        ]
-      }
-    ]
-  },
-  {
     "id": "cultural-collectibles-ip-packaging",
-    "number": "09",
+    "number": "03",
     "year": "2026",
     "categories": [
       "editorial",
@@ -1181,6 +668,519 @@ const CASE_STUDIES = [
               "zh": "06 — 盲盒外包装完整展开图与印刷排版"
             }
           }
+        ]
+      }
+    ]
+  },
+  {
+    id: "yuma-campus-wayfinding",
+    number: "04",
+    year: "2025 — 2026",
+    categories: ["wayfinding", "identity"],
+    featured: true,
+    cover: "assets/wf_built_01_gate.jpg",
+    coverMode: "cover",
+    coverBg: "#E6E8E4",
+    title: {
+      en: "YUMA Campus — Wayfinding & Shop-Floor Visual System",
+      zh: "玉马科技 — 厂区四级导视与车间目视化系统"
+    },
+    subtitle: {
+      en: "Built Environmental Graphic System · 10+ Buildings Coded & Installed May 2026",
+      zh: "十余栋建筑工业园区寻路体系 · 建筑编码、四级标牌与车间目视化（已落地）"
+    },
+    client: {
+      en: "Shandong Yuma Sun-shading Technology Corp., Ltd.",
+      zh: "山东玉马遮阳科技股份有限公司"
+    },
+    industry: {
+      en: "Publicly Listed Functional Textile Manufacturer",
+      zh: "上市功能性遮阳材料制造企业"
+    },
+    scope: {
+      en: "Flow Analysis · Building Coding · 4-Level Signage · Shop-Floor Visuals · On-Site Sign-Off",
+      zh: "人流分析 · 建筑编码 · 四级导视标牌 · 车间目视化 · 制作落地验收"
+    },
+    deliverables: {
+      en: "Campus M/A Coding System, L1–L4 Sign Family Fabrication Drawings, Lawn Sculpture, Workshop Culture & Board System",
+      zh: "M/A 建筑编码总图、L1–L4 四级标牌生产完稿、草坪立体标识、车间文化墙与看板体系"
+    },
+    tags: {
+      en: ["Wayfinding", "Environmental", "Built 2026"],
+      zh: ["导视系统", "空间目视化", "已落地"]
+    },
+    challenge: {
+      en: "Spanning more than ten production and office buildings, the YUMA manufacturing campus had expanded organically over decades — leaving visiting clients, logistics drivers, and new hires relying on verbal directions, while interior workshop boards lacked visual cohesion.",
+      zh: "玉马科技厂区拥有十余栋生产与办公建筑，随业务扩张访客、货运司机与新员工长期依赖口头问路；同时车间内部看板、制度牌与文化墙各自为政，缺乏与上市制造企业相匹配的现代工业秩序。"
+    },
+    strategy: {
+      en: "Design began with circulation mapping from both campus gates down to every floor and room. I coded every structure by function — M (Manufacturing, M1–M14) and A (Administration, A1–A4) — turning alphanumeric codes into the shared language across all four signage tiers. Every exterior totem shares one Swiss-grid architecture: architectural light-grey panels, white information fields, a signal-yellow utility band, and locked code positions; indoors, workshop walls and boards unify under one warm terracotta-brown header system.",
+      zh: "设计从全厂人车动线分析切入，将“入口→道路→楼栋→房间”拆解为清晰的四级信息层级；以功能建立全厂通用语言——M 代表生产区（M1–M14）、A 代表办公区（A1–A4）。室外四级标牌严格共用浅灰板面、白色信息区与黄色警示窄带，编号坐标绝对锁定；室内车间目视化则以统一褐色版头与标准栏宽收束看板、文化墙与安全提示。"
+    },
+    outcome: {
+      en: "Independently designed from circulation audit through fabrication drawings and on-site installation supervision. Completed and installed campus-wide in May 2026 — transforming daily logistics navigation, visitor reception, and shop-floor visual discipline.",
+      zh: "从前期人流调研、建筑编码、四级标牌结构规范到对接制作与现场质量验收全流程独立交付，已于 2026 年 5 月全面安装落地，显著提升厂区寻路效率与上市企业现场形象。"
+    },
+    chapters: [
+      {
+        heading: { en: "01 / Built Campus Installation (May 2026)", zh: "01 / 厂区实景落地（2026 年 5 月）" },
+        text: {
+          en: "Photographed in visitor arrival sequence after full fabrication and installation: main gate overall campus map totem, sculptural lawn identity, primary and secondary road junction directionals, and high-visibility logistics loading bays.",
+          zh: "全部标牌已于 2026 年 5 月制作安装完成。实景摄影按访客与货运车辆的行进动线依次展开：主入口总平面导视牌、草坪立体标识、道路主次节点方向牌及车间卸货通道口编号。"
+        },
+        layout: "hero-then-grid",
+        images: [
+          { src: "assets/wf_built_01_gate.jpg", caption: { en: "01 — Main Gate · L1 Overall Campus Map Totem (Built)", zh: "01 — 主入口 · 一级厂区总平面导视牌实景" } },
+          { src: "assets/wf_built_02_lawn.jpg", caption: { en: "02 — Central Lawn · 3D Architectural YUMA Lettering", zh: "02 — 厂区草坪 · 立体品牌标识实景" } },
+          { src: "assets/wf_built_03_junction.jpg", caption: { en: "03 — Road Junction · L2 Directional Totem & Visitor Rules", zh: "03 — 道路节点 · 二级方向指示牌与访客须知" } },
+          { src: "assets/wf_built_04_building.jpg", caption: { en: "04 — Campus Node · L2 Directional Totem with Orientation Map", zh: "04 — 园区交叉口 · 二级方向牌与总图索引" } },
+          { src: "assets/wf_built_05_detail.jpg", caption: { en: "05 — Logistics Bay · High-Contrast Loading Dock Signage", zh: "05 — 生产车间 · 车辆通道与卸货门编号实景" } }
+        ]
+      },
+      {
+        heading: { en: "02 / Circulation Audit, M/A Coding & Sign Family", zh: "02 / 人流分析、M/A 编码与标牌家族架构" },
+        text: {
+          en: "Before shaping any hardware, I established the logical spine: four-tier decision points from two gates, the M/A functional campus master plan, and a unified visual grid locking typography, arrows, and color coding across every scale.",
+          zh: "秩序先于造型：先完成双入口四级寻路逻辑推演与 M/A 功能建筑编码总图，再由总图衍生出一级至四级标牌共享的版面模数、色带规则与编号坐标。"
+        },
+        layout: "hero-then-grid",
+        images: [
+          { src: "assets/wf_sys_03_family.jpg", caption: { en: "06 — Unified Sign Family · L1 Site Map / L2 Directional / L3 Directory / L4 Door", zh: "06 — 四级标牌家族总览 · 统一版式模数与色带规范" } },
+          { src: "assets/wf_sys_01_flow.jpg", caption: { en: "07 — Circulation & Flow Analysis · Four Information Tiers", zh: "07 — 人流分析 · 从双入口到房间的四级信息拆解" } },
+          { src: "assets/wf_sys_02_sitemap.jpg", caption: { en: "08 — Campus Master Plan · M (Manufacturing) & A (Admin) Coding", zh: "08 — 厂区总平面图 · M 生产区 / A 办公区编码体系" } }
+        ]
+      },
+      {
+        heading: { en: "03 / Four-Level Signage System Specification", zh: "03 / 四级标牌系统视觉规范" },
+        text: {
+          en: "Each tier answers one exact navigational question: Level 1 orients at campus gates; Level 2 directs vehicles and pedestrians at junctions; Level 3 indexes floors at building entries and lift lobbies; Level 4 identifies rooms and shared facilities.",
+          zh: "每一级标牌只解决当前节点的精准决策：一级在入口建立全局认知，二级在岔口明确方向，三级在楼栋与电梯厅索引楼层部门，四级落实到具体门牌与公共设施。"
+        },
+        layout: "hero-then-grid",
+        images: [
+          { src: "assets/wf_sys_04_l1.jpg", caption: { en: "09 — Level 1 · Campus Overall Map Sign Specification", zh: "09 — 一级标牌 · 厂区总平面导视牌规范" } },
+          { src: "assets/wf_sys_05_l2.jpg", caption: { en: "10 — Level 2 · Roadway Directional Totem", zh: "10 — 二级标牌 · 道路节点方向指示牌" } },
+          { src: "assets/wf_sys_06_l3_bldg.jpg", caption: { en: "11 — Level 3 · Building Entrance & Floor Index", zh: "11 — 三级标牌 · 楼栋入口与楼层索引" } },
+          { src: "assets/wf_sys_07_l3_lift.jpg", caption: { en: "12 — Level 3 · Elevator Lobby Directory", zh: "12 — 三级标牌 · 电梯厅楼层索引牌" } },
+          { src: "assets/wf_sys_08_l4_door.jpg", caption: { en: "13 — Level 4 · Room Plaques & Shared Facilities", zh: "13 — 四级标牌 · 房间门牌与公共设施标识" } }
+        ]
+      },
+      {
+        heading: { en: "04 / Shop-Floor Visual Management System", zh: "04 / 车间内部目视化管理系统" },
+        text: {
+          en: "Extending the system inside production workshops: corporate culture walls, department bulletin boards, regulation plaques, and safety counters share one disciplined brown header and modular column grid — replacing ad-hoc postings with lasting visual order.",
+          zh: "导视系统的第二篇章深入生产车间内部：将企业文化墙、部门公告栏、管理看板与安全提示统一纳入同一套褐色版头与标准栏宽，让零散张贴物回归整洁高效的目视化体系。"
+        },
+        layout: "hero-then-grid",
+        images: [
+          { src: "assets/wf_shop_01_culture.jpg", caption: { en: "14 — Workshop Corporate Culture & Bulletin Wall · Spatial View", zh: "14 — 车间企业文化墙与公告栏 · 空间应用效果" } },
+          { src: "assets/wf_shop_02_board.jpg", caption: { en: "15 — Production Management & Safety Visual Board", zh: "15 — 车间生产管理与安全看板效果" } },
+          { src: "assets/wf_shop_03_elevation.jpg", caption: { en: "16 — Modular Culture Wall Elevation & Grid Breakdown", zh: "16 — 车间文化墙标准展开图与版面网格" } }
+        ]
+      }
+    ]
+  },
+  {
+    id: "yuma-engineering-brochure",
+    number: "05",
+    year: "2026",
+    categories: ["editorial"],
+    featured: true,
+    cover: "assets/eng_01_intro.jpg",
+    coverMode: "contain",
+    coverBg: "#000000",
+    title: {
+      en: "YUMA Architectural — Solar Shading Engineering Monograph",
+      zh: "玉马遮阳 — 建筑工程遮阳面料专题画册"
+    },
+    subtitle: {
+      en: "Architectural Specifier Publication · Thermal Data, Global Landmarks & Fabric Selection Guide",
+      zh: "面向建筑师与工程方的专业出版物 · 热能数据可视化、世界地标与选型指南"
+    },
+    client: {
+      en: "Shandong Yuma Sun-shading Technology Corp., Ltd.",
+      zh: "山东玉马遮阳科技股份有限公司"
+    },
+    industry: {
+      en: "Architectural Materials & Green Building",
+      zh: "建筑遮阳材料与绿色节能建筑"
+    },
+    scope: {
+      en: "Editorial Concept · Architectural Layout · Technical Data Tables · Specifier Guide",
+      zh: "专题策展 · 建筑杂志级版式 · 节能数据可视化 · 面料选型指南"
+    },
+    deliverables: {
+      en: "4-Part Engineering Editorial Brochure (27+ Spreads), SHGC/ROI Charts, Global Openness Map",
+      zh: "四大篇章建筑工程画册（27+ 跨页）、SHGC/能耗对照图表、全球气候开孔率选型图谱"
+    },
+    tags: {
+      en: ["Editorial & Print", "Architecture", "Data Design"],
+      zh: ["建筑画册", "数据排版", "选型指南"]
+    },
+    challenge: {
+      en: "Architects, curtain-wall consultants, and commercial developers rarely read conventional manufacturer catalogs. YUMA needed an editorial-grade engineering publication that speaks the language of architecture — proving the thermal, economic, acoustic, and aesthetic value of solar shading fabrics with authoritative data.",
+      zh: "建筑设计师、幕墙顾问与商业地产开发商对传统工厂型样本并不买账。玉马需要一本具备建筑专著质感的工程画册，以权威建筑物理数据（SHGC、制冷负荷、吸音系数、全球防火认证）证明遮阳面料的系统价值。"
+    },
+    strategy: {
+      en: "I structured the monograph around one thesis: 'Why every great building must learn to control light.' High-contrast black photographic dividers slice cleanly into crisp white Swiss data spreads — contrasting SHGC (0.87 → 0.16) and cooling loads (180W/m² → 33W/m²) in razor-sharp tabular typography, paired with global architectural icons (Institut du Monde Arabe, Al Bahar Towers) and a latitude-based openness selection guide.",
+      zh: "全书以“为什么一座伟大的建筑必须学会控制光”为叙事主轴。以高反差建筑光影黑页作为四大篇章分割，切换至极简白底瑞士数据跨页——清晰对比 SHGC（0.87 降至 0.16）与制冷负荷（180W/m² 降至 33W/m²），串联巴黎阿拉伯世界研究所、阿布扎比阿尔巴哈塔等世界地标案例，并构建全球气候带开孔率选型图谱。"
+    },
+    outcome: {
+      en: "Created a flagship B2B architectural specifier tool spanning four chapters (Six Architectural Values, Global Landmarks, Fabric Selection Guide, Global Fire & Aging Certifications) that elevates YUMA from fabric supplier to architectural daylighting partner.",
+      zh: "打造出覆盖“六大建筑价值—世界地标—主流面料甄选指南—全球防火与耐候认证”四大篇章的高端工程画册，助力玉马从材料制造商向建筑控光解决方案伙伴完成品牌跃迁。"
+    },
+    chapters: [
+      {
+        heading: { en: "01 / Opening Thesis & Thermal / Economic Proof", zh: "01 / 建筑控光宣言与热能/经济数据论证" },
+        text: {
+          en: "Bold architectural photography meets razor-sharp Swiss tabular hierarchy: thermal radiation interception (SHGC), HVAC cooling load reduction, and lifecycle payback metrics.",
+          zh: "以高反差建筑玻璃幕墙视觉切入“什么是遮阳面料”，继而通过精准的数据表格可视化呈现 SHGC 太阳得热系数、单位制冷负荷降幅与 REHVA 节能回本周期。"
+        },
+        layout: "wide-stack",
+        images: [
+          { src: "assets/eng_01_intro.jpg", caption: { en: "01 — Opening Spread · What is Solar Shading Fabric?", zh: "01 — 开篇跨页 · 什么是遮阳面料" } },
+          { src: "assets/eng_02_part01.jpg", caption: { en: "02 — Part 01 Divider · Six Values of Shading in Architecture", zh: "02 — 第一篇章扉页 · 遮阳之于建筑的六大价值" } },
+          { src: "assets/eng_03_thermal.jpg", caption: { en: "03 — Chapter 01 Thermal · SHGC Interception Comparison", zh: "03 — 热能篇 · 围护体系 SHGC 综合对比" } },
+          { src: "assets/eng_04_cooling.jpg", caption: { en: "04 — Cooling Load Reduction (180W/m² → 33W/m²)", zh: "04 — 降低制冷负荷 · 单位面积冷负荷量化对比" } },
+          { src: "assets/eng_05_economics.jpg", caption: { en: "05 — Chapter 02 Economics · Energy Investment Payback", zh: "05 — 经济篇 · 节能投资与维护周期测算" } }
+        ]
+      },
+      {
+        heading: { en: "02 / Space, Acoustics & Global Architectural Icons", zh: "02 / 景观溢价、声环境美学与世界建筑地标" },
+        text: {
+          en: "Moving beyond energy metrics into spatial quality: preserving panoramic view premiums, acoustic absorption (NRC), interior atmosphere, and benchmark facade studies in Paris and Abu Dhabi.",
+          zh: "从能耗数据延伸至空间体验：阐释高端酒店的“景观溢价”透视能力、多孔织物的声学吸音表现，并深度解析让·努维尔阿拉伯世界研究所与阿布扎比阿尔巴哈塔的控光哲学。"
+        },
+        layout: "wide-stack",
+        images: [
+          { src: "assets/eng_06_view.jpg", caption: { en: "06 — Preserving Panoramic View Value in Hospitality Spaces", zh: "06 — 透景能力与高端空间“景观溢价”" } },
+          { src: "assets/eng_07_acoustics.jpg", caption: { en: "07 — Chapters 05 & 06 · Acoustic Comfort & Spatial Aesthetics", zh: "07 — 声环境篇与美学篇 · NRC 吸音指标与室内光影气质" } },
+          { src: "assets/eng_08_landmark_paris.jpg", caption: { en: "08 — Architectural Reference · Institut du Monde Arabe, Paris", zh: "08 — 建筑参考 · 巴黎阿拉伯世界研究所" } },
+          { src: "assets/eng_09_landmark_abudhabi.jpg", caption: { en: "09 — Architectural Reference · Al Bahar Towers, Abu Dhabi", zh: "09 — 建筑参考 · 阿布扎比阿尔巴哈塔" } }
+        ]
+      },
+      {
+        heading: { en: "03 / Fabric Selection System & Global Certifications", zh: "03 / 面料甄选系统与全球权威认证矩阵" },
+        text: {
+          en: "Practical specifier tools: magnified weave structures and specs for Sun Screen & Shangri-La fabrics, a global climate-zone & building-orientation openness guide, and international fire-retardancy compliance (M1, EN13773, NFPA701, CAN/ULC-S109).",
+          zh: "为工程选型提供直接工具：阳光面料与香格里拉面料的微观织纹与参数卡、结合全球纬度气候带与建筑朝向的开孔率指南针图谱，以及法标/欧标/美标/加标全系防火耐候认证表。"
+        },
+        layout: "wide-stack",
+        images: [
+          { src: "assets/eng_10_part03.jpg", caption: { en: "10 — Part 03 Divider · Precision Fabric Selection Guide", zh: "10 — 第三篇章扉页 · 精织控光面料甄选指南" } },
+          { src: "assets/eng_11_sunscreen.jpg", caption: { en: "11 — Sun Screen Fabric · Spec Sheet & Weave Diagram", zh: "11 — 阳光面料 · 规格参数、织纹结构与应用场景" } },
+          { src: "assets/eng_12_shangrila.jpg", caption: { en: "12 — Shangri-La Fabric · Structural Cross-Section & Interiors", zh: "12 — 香格里拉面料 · 结构示意与高端人居场景" } },
+          { src: "assets/eng_13_openness_map.jpg", caption: { en: "13 — Color Reflectance & Global Openness Factor Orientation Guide", zh: "13 — 颜色选型与全球气候带/建筑朝向开孔率指南" } },
+          { src: "assets/eng_14_certifications.jpg", caption: { en: "14 — Global Fire Safety Standards & Extreme Climate Durability", zh: "14 — 全球防火认证测试矩阵与极端环境耐候实证" } }
+        ]
+      }
+    ]
+  },
+  {
+    id: "juyao-packaging-identity",
+    number: "06",
+    year: "2026",
+    categories: ["identity", "marks"],
+    featured: true,
+    cover: "assets/jb_mock.jpg",
+    coverMode: "cover",
+    coverBg: "#E9EDF5",
+    title: {
+      en: "Weifang Juyao Packaging — Brand Identity System",
+      zh: "潍坊巨耀包装 — 品牌标志与视觉识别系统"
+    },
+    subtitle: {
+      en: "Interlocking JU Monogram · Geometric Pattern System & Embossed Stationery",
+      zh: "J + U 正负形互锁标志 · 连续辅助纹样与压凹办公包装延展"
+    },
+    client: {
+      en: "Weifang Juyao Packaging Co., Ltd.",
+      zh: "潍坊巨耀包装有限公司"
+    },
+    industry: {
+      en: "Industrial Packaging & Precision Manufacturing",
+      zh: "工业包装与精密制造"
+    },
+    scope: {
+      en: "Brand Strategy · Monogram Mark · Pattern System · Stationery & Packaging Mockups",
+      zh: "标志策略 · 字母正负形标志 · 辅助纹样 · 办公物料与包装应用"
+    },
+    deliverables: {
+      en: "JU Interlocking Monogram, Bilingual Lockups, Repeating Brand Pattern, Embossed Stationery Suite",
+      zh: "JU 互锁主标志、中英标准组合、连续辅助纹样与全套压凹办公包装延展"
+    },
+    tags: {
+      en: ["Brand Identity", "Logo Design", "Packaging"],
+      zh: ["品牌标志", "视觉识别", "包装制造"]
+    },
+    challenge: {
+      en: "Industrial packaging manufacturers frequently suffer from dated, generic emblems that fail to signal precision or modern supply-chain reliability. Juyao needed a distinctive, internationally legible visual identity capable of standing out cleanly on cartons, seals, embossed stationery, and corporate touchpoints.",
+      zh: "传统工业包装企业普遍面临视觉陈旧、同质化严重的问题。巨耀包装希望通过一套兼具国际识别度与工业精密感的全新标志及视觉识别体系，在礼盒压凹、企业办公物料与品牌传播中建立鲜明辨识度。"
+    },
+    strategy: {
+      en: "Built around the pinyin initials J and U interlocked in crisp figure-ground harmony: the inner curve evokes bending, folding, and protective wrapping, while the sharp right-angled notch on the left recalls precision die-cutting and alignment. Rendered in high-conviction cobalt blue, the mark repeats effortlessly into architectural surface patterns.",
+      zh: "从“巨耀”拼音首字母 J 与 U 切入，以极简正负形实现精密互锁：内弯弧度象征包装的折弯、包覆与稳固承托，左侧直角切口呼应精密切割与对位基准；配以高饱和钴蓝主色，图形既可独立成章，也能延展为连续几何辅助纹样。"
+    },
+    outcome: {
+      en: "Stress-tested across reversed-out scales, multi-lockup grids, repeating brand patterns, blind-debossed notebooks, envelopes, and carrier bags — delivering a timeless, production-ready industrial packaging identity.",
+      zh: "完整验证了反白缩放、标准组合、连续纹样以及压凹笔记本、信封、礼盒与手提袋等真实物料的落地效果，建立起克制而极具辨识度的现代包装品牌资产。"
+    },
+    chapters: [
+      {
+        heading: { en: "01 / Interlocking JU Monogram & System Rules", zh: "01 / J + U 字母正负形标志与推导规范" },
+        text: {
+          en: "Latin initials J and U lock together as figure and ground — uniting folding curvature with right-angled cutting precision across primary lockups, reversed applications, and modular variants.",
+          zh: "将拼音首字母 J 与 U 做正负形咬合，兼顾包覆弧度与精密切角；系统覆盖主标志组合、JU + yao 字标推导、反白大尺度块面与图形变体测试。"
+        },
+        layout: "grid-2",
+        images: [
+          { src: "assets/jb_logo.jpg", caption: { en: "01 — Primary JU Monogram Mark", zh: "01 — 主标志规范" } },
+          { src: "assets/jb_juyao.jpg", caption: { en: "02 — Derivation · JU + yao Wordmark", zh: "02 — 字母推导 · JU + yao 组合" } },
+          { src: "assets/jb_block.jpg", caption: { en: "03 — Reversed & High-Contrast Scale", zh: "03 — 反白与高对比视觉块面" } },
+          { src: "assets/jb_vars.jpg", caption: { en: "04 — Symbol Variations & Grid Behavior", zh: "04 — 图形变体与模块测试" } }
+        ]
+      },
+      {
+        heading: { en: "02 / Pattern System & Corporate Stationery", zh: "02 / 辅助纹样与企业办公包装延展" },
+        text: {
+          en: "The symbol scales into repeating geometric patterns or stands cleanly on blind-debossed notebooks, rigid boxes, envelopes, and stationery suites.",
+          zh: "核心图形可阵列排布为品牌专属辅助纹样，或作为独立印记落于压凹硬壳笔记本、礼盒、信封与全套企业办公物料之中。"
+        },
+        layout: "grid-2",
+        images: [
+          { src: "assets/jb_slogan.jpg", caption: { en: "05 — Chinese Brand Lockup & Typography", zh: "05 — 中文品牌组合与字体应用" } },
+          { src: "assets/jb_pattern.jpg", caption: { en: "06 — Repeating Geometric Pattern System", zh: "06 — 连续几何辅助纹样系统" } },
+          { src: "assets/jb_mock.jpg", caption: { en: "07 — Embossed Stationery & Packaging Suite I", zh: "07 — 压凹办公礼盒与信封物料 I" } },
+          { src: "assets/jm3c.jpg", caption: { en: "08 — Corporate Stationery & Applications II", zh: "08 — 企业办公与包装应用 II" } }
+        ]
+      }
+    ]
+  },
+  {
+    id: "yuma-35th-anniversary",
+    number: "07",
+    year: "2026",
+    categories: ["identity", "marks"],
+    featured: false,
+    cover: "assets/s3_image19.jpg",
+    coverMode: "contain",
+    coverBg: "#9B0C13",
+    title: {
+      en: "YUMA 35th Anniversary — Commemorative Identity System",
+      zh: "玉马科技 — 起源 35 周年暨上市 5 周年标识系统"
+    },
+    subtitle: {
+      en: "Woven Textile Numerals · 1991–2026 Milestone Mark & Executive Packaging",
+      zh: "织物经纬线条数字结构 · 1991–2026 庆典标志与礼盒延展"
+    },
+    client: {
+      en: "Shandong Yuma Sun-shading Technology Corp., Ltd.",
+      zh: "山东玉马遮阳科技股份有限公司"
+    },
+    industry: {
+      en: "Functional Sun-Shading Textiles (Publicly Listed)",
+      zh: "功能性遮阳新材料（上市企业）"
+    },
+    scope: {
+      en: "Anniversary Mark · Key Visual Banner · Packaging & Merchandise",
+      zh: "周年庆典主标 · 主视觉横幅 · 手提袋与定制礼盒"
+    },
+    deliverables: {
+      en: "Metallic Commemorative Mark, Key Visual Banner, Carrier Bag, Executive Gift Box",
+      zh: "周年金属立体标识、庆典主视觉横幅、定制手提袋与高管礼盒"
+    },
+    tags: {
+      en: ["Marks & Collateral", "Brand Identity", "Packaging"],
+      zh: ["周年标识", "庆典视觉", "礼盒包装"]
+    },
+    challenge: {
+      en: "Celebrating both 35 years since founding (1991) and the 5th anniversary of its Shenzhen Stock Exchange listing, YUMA needed a dignified commemorative mark rooted in its actual craft rather than generic festive clichés.",
+      zh: "值玉马起源 35 周年暨深交所上市 5 周年双节点，企业需要一枚摆脱俗套节庆感、真正根植于遮阳织造本业且具备上市企业厚重格局的纪念标识系统。"
+    },
+    strategy: {
+      en: "I constructed the numerals '35' from tightly parallel woven lines directly echoing the warp and weft of precision sun-shading fabric. The corporate YUMA wordmark nests seamlessly across the central bridge, anchored by '1991 / 2026' on the left counter, rendered in brushed ceremonial gold over deep vermilion.",
+      zh: "以精密平行的编织线条构筑数字“35”，直接呼应功能性遮阳面料的经纬织造工艺；品牌字标 YUMA 嵌入数字腰部形成视觉枢纽，左侧嵌入 1991—2026 纪年刻度，以拉丝金配深红礼仪配色呈现。"
+    },
+    outcome: {
+      en: "Unified the company's 2026 anniversary visual identity across ceremony backdrops, custom carrier bags, and executive gift boxes — maintaining crisp legibility across foil stamping, print, and large-scale display.",
+      zh: "全面统一 2026 周年庆典的视觉表达，顺畅延展至主背景墙、定制手提袋及纪念礼盒，在烫金、印刷与大屏显示下均保持高度锐利。"
+    },
+    chapters: [
+      {
+        heading: { en: "01 / Commemorative Mark & Packaging Extensions", zh: "01 / 纪念标识与庆典包装延展" },
+        text: {
+          en: "Parallel line weights are calibrated to hold crisp optical spacing across ceremonial banners, foil-stamped carrier bags, and executive gift packaging.",
+          zh: "精密校准平行线槽比例，确保标识在庆典主视觉横幅、烫金手提袋与高管纪念礼盒中均保持清晰锐利的光学节奏。"
+        },
+        layout: "hero-then-grid",
+        images: [
+          { src: "assets/s3_image19.jpg", caption: { en: "01 — Primary Ceremonial Mark & Banner Lockup", zh: "01 — 周年庆典主视觉横幅组合" } },
+          { src: "assets/s3_image22.jpg", caption: { en: "02 — Commemorative Carrier Bag", zh: "02 — 庆典定制手提袋" } },
+          { src: "assets/s3_image23.jpg", caption: { en: "03 — Executive Anniversary Gift Box", zh: "03 — 35 周年定制礼盒包装" } }
+        ]
+      }
+    ]
+  },
+  {
+    id: "yuma-commerce-emblem",
+    number: "08",
+    year: "2025",
+    categories: ["identity", "marks"],
+    featured: false,
+    cover: "assets/sxy.jpg",
+    coverMode: "contain",
+    coverBg: "#FFFFFF",
+    title: {
+      en: "YUMA Institute of Commerce — Institutional Emblem",
+      zh: "玉马商学院 — 院徽与标准识别系统"
+    },
+    subtitle: {
+      en: "Seal-Script Monogram · Bilingual Ring Emblem & Enamel Badge Production",
+      zh: "篆刻“商”字纹章 · 中英双语环形院徽与珐琅徽章落地"
+    },
+    client: {
+      en: "YUMA Institute of Commerce",
+      zh: "玉马商学院"
+    },
+    industry: {
+      en: "Corporate Education & Executive Training",
+      zh: "企业大学与管理培训机构"
+    },
+    scope: {
+      en: "Institutional Emblem · Bilingual Seal · Calligraphic Lockup · Badge Spec",
+      zh: "院徽设计 · 中英双语标准组合 · 徽章与证书规范"
+    },
+    deliverables: {
+      en: "Circular Seal Emblem, Horizontal Document Lockup, Gold-Plated Enamel Lapel Pin Production File",
+      zh: "圆形院徽、横向公文与课件组合标、鎏金珐琅胸章生产规范文件"
+    },
+    tags: {
+      en: ["Brand Identity", "Marks & Collateral", "Emblem"],
+      zh: ["院徽标志", "标志与延展", "机构识别"]
+    },
+    challenge: {
+      en: "Establishing a corporate academy for internal talent cultivation and industry partners required an institutional emblem with academic gravitas, cultural depth, and tactile craftsmanship suitable for certificates and metal lapel pins.",
+      zh: "玉马商学院承担企业内部人才培养与行业交流职能，需要一枚兼具东方人文底蕴与现代学府庄重感的院徽，能够稳健落地于结业证书、教学课件与金属徽章。"
+    },
+    strategy: {
+      en: "The Chinese character 商 (commerce) is carved in balanced seal-script geometry echoing classical bronze vessels and stability, set in a single authoritative vermilion red and encircled by bilingual typography. A horizontal lockup pairs the seal with expressive calligraphic Chinese lettering and refined serif English for official documents.",
+      zh: "将“商”字以均衡稳健的篆刻几何化方式切分重组，形似古鼎与门庭，赋予商道厚重底蕴；以单一朱红铺底、外环中英双语院名。横向标准组合搭配书法体院名与衬线英文，严谨区分徽章印章与公文课件两大使用场景。"
+    },
+    outcome: {
+      en: "Successfully produced as gold-rimmed cloisonné lapel badges and adopted across all YUMA Institute of Commerce diplomas, lecture decks, and executive workshops.",
+      zh: "已实际落地制作鎏金珐琅胸章，并全面应用于玉马商学院毕业证书、课程讲义与高管研修班全套视觉物料。"
+    },
+    chapters: [
+      {
+        heading: { en: "01 / Seal Emblem, Lockup & Metal Fabrication", zh: "01 / 环形院徽、横向组合与金属徽章实景" },
+        text: {
+          en: "Minimal stroke-width tolerances were engineered from the outset so the negative-space seal script casts cleanly at 25mm enamel pin scale without ink bleeding or plating collapse.",
+          zh: "在矢量绘制阶段即严控最小线宽与镂空公差，确保阴刻篆书在 25mm 金属烤漆徽章的微小尺度下依旧线条利落、层次分明。"
+        },
+        layout: "grid-2",
+        images: [
+          { src: "assets/sxy_mark.jpg", caption: { en: "01 — Core Seal-Script Symbol · Spade-Coin Silhouette", zh: "01 — 核心纹章图形 · 布币造型与篆书符号" } },
+          { src: "assets/sxy.jpg", caption: { en: "02 — Horizontal Document Lockup, Circular Seal & Gold-Plated Enamel Badge", zh: "02 — 横向标准组合、圆形院徽与鎏金珐琅徽章成品" } }
+        ]
+      }
+    ]
+  },
+  {
+    id: "yuma-business-card",
+    number: "09",
+    year: "2026",
+    categories: ["digital", "identity"],
+    featured: false,
+    cover: "assets/card_cover.jpg",
+    coverMode: "cover",
+    coverBg: "#F1EFEA",
+    mediaBadge: { en: "▶ 41s Demo", zh: "▶ 41s 演示" },
+    title: {
+      en: "YUMA Digital Business Card — WeChat Mini Program",
+      zh: "玉马科技 — 企业电子名片微信小程序"
+    },
+    subtitle: {
+      en: "UI / UX Design & Full-Stack WeChat Cloud Delivery · Interactive Card, Poster & Approval Flow",
+      zh: "界面设计与全栈小程序开发 · 翻转名片、企业展厅、海报生成与云端审批系统"
+    },
+    client: {
+      en: "Shandong Yuma Sun-shading Technology Corp., Ltd.",
+      zh: "山东玉马遮阳科技股份有限公司"
+    },
+    industry: {
+      en: "Enterprise Digital Touchpoints & B2B Sales Enablement",
+      zh: "企业数字化触点与 B2B 商务拓客工具"
+    },
+    scope: {
+      en: "UI / UX Design · Mini Program Front-End · WeChat Cloud Functions & Admin Review",
+      zh: "UI / UX 界面设计 · 微信小程序前端 · 云函数与管理员审核后台"
+    },
+    deliverables: {
+      en: "Production WeChat Mini Program, Cloud DB & Review Workflow, Dynamic QR Poster Generator",
+      zh: "生产级微信小程序源码、微信云开发员工自助与审核后台、动态专属小程序码海报生成"
+    },
+    tags: {
+      en: ["Digital Product", "UI / UX", "Mini Program"],
+      zh: ["数字产品", "UI / UX", "微信小程序"]
+    },
+    video: {
+      src: "assets/yuma_card_demo.mp4",
+      poster: "assets/card_01_face.jpg",
+      portrait: true,
+      heading: {
+        en: "00 / Live Interactive Walkthrough (41s)",
+        zh: "00 / 实机交互流程演示（41 秒）"
+      },
+      specs: {
+        en: "WECHAT MINI PROGRAM · 41.5s · 60FPS · END-TO-END BUILD",
+        zh: "微信小程序实录 · 41.5 秒 · 60fps · 设计与开发全链路交付"
+      },
+      highlightsTitle: {
+        en: "KEY PRODUCT CAPABILITIES",
+        zh: "核心交互与系统能力"
+      },
+      highlights: {
+        en: [
+          "Tap-to-flip double-sided business card supporting both brand-pattern and portrait-photo backs",
+          "One-tap direct dial, WeChat ID copy, email, campus map navigation, and Save to Phone Contacts",
+          "Integrated mobile brand showcase below the card: company profile, shading categories, milestones & honors",
+          "Self-service employee creation & edit flow backed by WeChat Cloud admin review and diff highlighting",
+          "Automatic generation of per-employee Mini Program QR codes embedded into shareable invitation posters"
+        ],
+        zh: [
+          "轻触翻转双面电子名片：支持员工上传竖版职业照（背面自动重排布局）或保持默认品牌纹样",
+          "客户端高频动作一键直达：一键拨号、复制微信号、发邮件、导航至厂区、存入手机通讯录",
+          "名片下方无缝承接轻量级企业展厅：公司概况、家居/工程遮阳品类、发展历程与荣誉资质",
+          "微信云开发权限闭环：员工自助创建/修改提交，管理员审核通过后对外生效，变更项高亮提示",
+          "审核通过自动签发员工专属小程序码，一键生成高清转发名片海报"
+        ]
+      }
+    },
+    challenge: {
+      en: "Sales executives and trade-show teams frequently exchange paper cards that get misplaced while still needing to introduce YUMA's full product range and credentials on the spot. Meanwhile, HR and brand teams needed strict brand governance so employee-edited contact info never went live unchecked.",
+      zh: "商务团队在展会与拜访中分发传统纸质名片易丢失，且难以随手展示企业产品矩阵与资质背书；同时企业品牌部门希望既能让员工自主维护名片信息，又能确保所有对外展示内容经过审核与视觉统一。"
+    },
+    strategy: {
+      en: "I translated YUMA's tactile print VI into a warm espresso-and-ivory mobile interface. Opening with a physical-feeling flippable card and four circular quick actions, scrolling smoothly unfolds an editorial brand micro-site. Underneath the UI, I engineered a complete WeChat Cloud workflow separating public read-only cards from a gated employee editor and admin review console.",
+      zh: "将玉马平面 VI 的沉稳质感转译至移动端，以深褐渐变与暖象牙白卡片构建高级触感。首屏聚焦可翻转立体名片与四个高频快捷入口，下滑自然承接杂志级企业介绍；底层完整实现了基于微信云开发的员工自助编辑、管理员审批与专属小程序码签发体系。"
+    },
+    outcome: {
+      en: "Designed and coded end-to-end as a deploy-ready WeChat Mini Program with zero third-party SaaS lock-in — turning every employee's WeChat share into a unified, trackable brand touchpoint.",
+      zh: "从视觉规范、交互动效到小程序前端与云函数全链路独立交付，无需依赖第三方付费名片 SaaS，让每一位员工的微信分享都成为统一专业的企业品牌窗口。"
+    },
+    chapters: [
+      {
+        heading: { en: "01 / Core User Journey & Interface Screens", zh: "01 / 核心界面与交互流程" },
+        text: {
+          en: "Four key screens spanning recipient touchpoints and employee self-service: the interactive card face, product category showcase, corporate timeline & certifications, and the structured card-creation form.",
+          zh: "依次呈现客户接收端与员工自助端四个关键界面：立体翻转名片首屏、产品与应用展区、企业发展历程与荣誉资质，以及规范化的「创建我的名片」表单页。"
+        },
+        layout: "phone-grid-4",
+        images: [
+          { src: "assets/card_01_face.jpg", caption: { en: "01 — Interactive Card Face & Quick Actions", zh: "01 — 立体名片正面与快捷操作" } },
+          { src: "assets/card_02_products.jpg", caption: { en: "02 — Products & Shading Applications", zh: "02 — 产品与遮阳应用场景" } },
+          { src: "assets/card_03_history.jpg", caption: { en: "03 — Corporate Timeline & Certifications", zh: "03 — 发展历程与荣誉资质" } },
+          { src: "assets/card_04_create.jpg", caption: { en: "04 — Employee Self-Service Card Editor", zh: "04 — 员工自助创建与审核提交" } }
         ]
       }
     ]
