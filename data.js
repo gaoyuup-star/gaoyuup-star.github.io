@@ -1034,79 +1034,153 @@ const CASE_STUDIES = [
     ]
   },
   {
-    id: "cultural-collectibles-ip-packaging",
-    number: "09",
-    year: "2026",
-    categories: ["editorial", "marks"],
-    featured: false,
-    cover: "assets/bud_cover.jpg",
-    coverMode: "cover",
-    coverBg: "#0C0B09",
-    title: {
-      en: "Cultural Collectibles, Character IP & Packaging Design",
-      zh: "文创典藏卡牌、角色 IP 与商业包装合集"
+    "id": "cultural-collectibles-ip-packaging",
+    "number": "09",
+    "year": "2026",
+    "categories": [
+      "editorial",
+      "marks"
+    ],
+    "featured": false,
+    "cover": "assets/wu-renders/cover.webp",
+    "coverMode": "cover",
+    "coverBg": "#171615",
+    "title": {
+      "zh": "《悟 WU》佛教圣典收藏卡 · 文创设计",
+      "en": "WU — Buddhist Scripture Collectible Cards"
     },
-    subtitle: {
-      en: "Aśvaghoṣa Specialty-Print Card (63 × 88 mm) · Mascot IP & Blind-Box Packaging",
-      zh: "《马鸣菩萨讲经》特种印刷典藏卡牌 · 吉祥物 IP 与商业盲盒包装"
+    "subtitle": {
+      "zh": "五档稀有度、双语排版与特种印刷工艺渲染",
+      "en": "Five rarity tiers, bilingual typography & specialty finish renders"
     },
-    client: {
-      en: "Selected Cultural, Institutional & Commercial Commissions",
-      zh: "精选文创定制、机构 IP 与商业包装项目"
+    "client": {
+      "en": "Selected Cultural, Institutional & Commercial Commissions",
+      "zh": "精选文创定制、机构 IP 与商业包装项目"
     },
-    industry: {
-      en: "Cultural Collectibles, Specialty Printing & Consumer Packaging",
-      zh: "文创典藏、特种印刷与消费品包装"
+    "industry": {
+      "zh": "文创典藏 / 特种印刷 / 包装",
+      "en": "Cultural Collectibles / Specialty Printing / Packaging"
     },
-    scope: {
-      en: "Art Direction · Collectible Card Layout · Character IP · Packaging & Die-Lines",
-      zh: "美术指导 · 典藏卡牌版式与印前完稿 · 角色 IP · 商业盒型刀版包装"
+    "scope": {
+      "zh": "卡框与双语排版 · 特种印刷工艺设计 · 角色 IP 与包装",
+      "en": "Frame System & Bilingual Layout · Specialty Finishes · Character IP & Packaging"
     },
-    deliverables: {
-      en: "Devanāgarī Collectible Card (PDF/X-4 Print Package), 65th Anniversary Mascot IP, Blind-Box Packaging Suite",
-      zh: "天城体典藏卡牌成品与印刷模拟、校庆吉祥物 IP、商业盲盒系列卡牌与盒型刀版"
+    "deliverables": {
+      "zh": "五档牌面与效果渲染、角色 IP 与商业包装案例",
+      "en": "Five Card Tiers and Finish Renders, Character IP and Commercial Packaging"
     },
-    tags: {
-      en: ["Collectible Card", "Specialty Print", "IP & Packaging"],
-      zh: ["文创卡牌", "特种印刷", "IP 与包装"]
+    "tags": {
+      "en": [
+        "Collectible Card",
+        "Specialty Print",
+        "IP & Packaging"
+      ],
+      "zh": [
+        "文创卡牌",
+        "特种印刷",
+        "IP 与包装"
+      ]
     },
-    challenge: {
-      en: "Cultural collectibles and consumer retail lines demand expressive visual storytelling backed by exact print engineering — whether crafting a 63 × 88 mm specialty-finish Buddhist narrative card in classical Devanāgarī Pali script, shaping an approachable anniversary mascot, or launching a collectible blind-box packaging series.",
-      zh: "文创典藏与消费品包装既要求鲜明的叙事表现力，也考验精准的印前工艺落地——从 63 × 88 mm 方寸卡牌上的巴利文天城体排版与特种印刷模拟，到高亲和力的机构吉祥物 IP 与商业盲盒盒型包装。"
+    "challenge": {
+      "zh": "在 63 × 88 mm 的卡面上，同时呈现叙事插画、中英经文、出处和编号。五档必须一眼能分辨，却不能因为装饰变多而挤压画面。",
+      "en": "A 63 × 88 mm face has to hold narrative art, bilingual scripture, source credit and numbering. Five rarities must read at a glance without crowding the artwork."
     },
-    strategy: {
-      en: "For Master Aśvaghoṣa Teaching the Dharma (Dhammapada 354), I framed the figure beneath Gandhāran columns and a gold halo with sculpted horse-head and Dharma-wheel medallions, prepared to 508 ppi PDF/X-4 press specs (matte lamination, hot-foil gold lettering, Spot UV & R2.7 mm die-cut). Alongside it sit two IP & packaging works: the CUC 65th-anniversary mascot 'Chuan Chuan' and the 'Cheerful Beloved' blind-box character & retail packaging system.",
-      zh: "《马鸣菩萨讲经》卡牌以犍陀罗立柱、金箔光环与马首/法轮双徽烘托《法句经》354 颂天城体经句，并按 508 ppi PDF/X-4 印前标准完稿（覆哑膜、电化铝烫金、局部 UV 与 R2.7 mm 圆角模切）；同时收录中国传媒大学 65 周年吉祥物“传传” IP 延展与《一夜一趣》商业盲盒全套视觉及印刷刀版。"
+    "strategy": {
+      "zh": "C、U、R 用青铜、古银与金色框体区分；SR、WR 去掉外框，让插画铺满卡面。英文经文排两行，中文、出处和页脚各有固定位置。卡面由原画、框体、局部渐变与文字逐层拼贴，不整张重绘。",
+      "en": "Bronze, antique silver and gold frames distinguish C, U and R; SR and WR give the full card to the illustration. English scripture runs over two lines, with dedicated positions for Chinese, source and footer. Original artwork, frame, gradients and type are composited as separate layers."
     },
-    outcome: {
-      en: "Delivered press-verified production packages across cultural collectibles, institutional IP, and retail packaging — demonstrating tactile print mastery alongside expressive character and graphic illustration.",
-      zh: "横跨典藏级特种印刷、机构角色 IP 与商业零售包装三大方向，均交付至印厂可直接上机的完稿级成果。"
+    "outcome": {
+      "zh": "五张效果图展示从带框牌面到满幅插画的层级变化。观音 WR 的工艺设计包括香槟金箔、珠光和透明厚版 UV。图为效果渲染，不是量产实拍。",
+      "en": "Five renders show the progression from framed layouts to full-bleed artwork. Guanyin WR combines champagne foil, pearlescence and clear raised UV. These are visualizations, not photographs of production cards."
     },
-    chapters: [
+    "chapters": [
       {
-        heading: { en: "01 / Aśvaghoṣa Collectible Card & Press Proof", zh: "01 / 《马鸣菩萨讲经》典藏卡牌与印刷模拟" },
-        text: {
-          en: "Finalized Devanāgarī Pali limited edition (001/100) paired with its 3.5 mm bleed, crop-mark, and specialty-finish press proof simulation.",
-          zh: "展示最终定稿的天城体巴利文典藏主版（001/100），以及带 3.5 mm 出血、裁切线与烫金/UV 工艺的成品印刷效果模拟。"
+        "heading": {
+          "zh": "01 / 《悟 WU》五档卡牌渲染",
+          "en": "01 / WU Collectibles — Five Rarity Tiers"
         },
-        layout: "grid-2",
-        images: [
-          { src: "assets/bud_01_devanagari.jpg", caption: { en: "01 — Primary Edition · Devanāgarī Pali Script (001/100)", zh: "01 — 定稿主版 · 天城体巴利文（001/100）" } },
-          { src: "assets/bud_05_proof.jpg", caption: { en: "02 — Bleed, Crop Marks & Finished Press Simulation", zh: "02 — 出血、裁切线与成品效果模拟" } }
+        "text": {
+          "zh": "从青铜、古银和金色框体，到无框的 SR 与 WR。下方五张为同一套卡牌的工艺效果渲染。",
+          "en": "Bronze, antique silver and gold frames give way to the borderless SR and WR designs. These five renders present the same card system across every rarity."
+        },
+        "layout": "wu-renders",
+        "images": [
+          {
+            "src": "assets/wu-renders/wr.webp",
+            "caption": {
+              "zh": "WR · 大悲观音",
+              "en": "WR · Guanyin of Great Compassion"
+            }
+          },
+          {
+            "src": "assets/wu-renders/c.webp",
+            "caption": {
+              "zh": "C · 仙人之泪",
+              "en": "C · The Hermit’s Tears"
+            }
+          },
+          {
+            "src": "assets/wu-renders/u.webp",
+            "caption": {
+              "zh": "U · 舍身饲虎",
+              "en": "U · Feeding the Tigress"
+            }
+          },
+          {
+            "src": "assets/wu-renders/r.webp",
+            "caption": {
+              "zh": "R · 白象入梦",
+              "en": "R · Dream of the White Elephant"
+            }
+          },
+          {
+            "src": "assets/wu-renders/sr.webp",
+            "caption": {
+              "zh": "SR · 释迦牟尼诞生",
+              "en": "SR · The Birth of Śākyamuni"
+            }
+          }
         ]
       },
       {
-        heading: { en: "02 / Character IP & Commercial Blind-Box Packaging", zh: "02 / 吉祥物角色 IP 与商业盲盒包装" },
-        text: {
-          en: "Institutional mascot IP 'Chuan Chuan' designed for Communication University of China's 65th anniversary, paired with commercial key visuals, collectible character cards, 3D mockups, and full print die-lines for 'Cheerful Beloved.'",
-          zh: "涵盖中国传媒大学 65 周年校庆吉祥物“传传”动作系列与纹样延展，以及《一夜一趣》创意睡衣盲盒主视觉、角色卡牌、3D 包装渲染与完整盒型刀版。"
+        "heading": {
+          "en": "02 / Character IP & Commercial Blind-Box Packaging",
+          "zh": "02 / 吉祥物角色 IP 与商业盲盒包装"
         },
-        layout: "grid-2",
-        images: [
-          { src: "assets/ill_05_mascot.jpg", caption: { en: "03 — CUC 65th Anniversary Mascot 'Chuan Chuan' IP", zh: "03 — 中国传媒大学 65 周年吉祥物“传传” IP 延展" } },
-          { src: "assets/ill_06_pkg_kv.jpg", caption: { en: "04 — Blind-Box Campaign Key Visual & Graphic System", zh: "04 — 睡衣盲盒 · 主视觉与波普图形系统" } },
-          { src: "assets/ill_07_pkg_cards.jpg", caption: { en: "05 — Collectible Character Cards & 3D Packaging Mockup", zh: "05 — 角色系列插画卡与 3D 包装展示" } },
-          { src: "assets/ill_08_pkg_box.jpg", caption: { en: "06 — Full Box Packaging Die-Line & Print Layout", zh: "06 — 盲盒外包装完整展开图与印刷排版" } }
+        "text": {
+          "en": "Institutional mascot IP 'Chuan Chuan' designed for Communication University of China's 65th anniversary, paired with commercial key visuals, collectible character cards, 3D mockups, and full print die-lines for 'Cheerful Beloved.'",
+          "zh": "涵盖中国传媒大学 65 周年校庆吉祥物“传传”动作系列与纹样延展，以及《一夜一趣》创意睡衣盲盒主视觉、角色卡牌、3D 包装渲染与完整盒型刀版。"
+        },
+        "layout": "grid-2",
+        "images": [
+          {
+            "src": "assets/ill_05_mascot.jpg",
+            "caption": {
+              "en": "03 — CUC 65th Anniversary Mascot 'Chuan Chuan' IP",
+              "zh": "03 — 中国传媒大学 65 周年吉祥物“传传” IP 延展"
+            }
+          },
+          {
+            "src": "assets/ill_06_pkg_kv.jpg",
+            "caption": {
+              "en": "04 — Blind-Box Campaign Key Visual & Graphic System",
+              "zh": "04 — 睡衣盲盒 · 主视觉与波普图形系统"
+            }
+          },
+          {
+            "src": "assets/ill_07_pkg_cards.jpg",
+            "caption": {
+              "en": "05 — Collectible Character Cards & 3D Packaging Mockup",
+              "zh": "05 — 角色系列插画卡与 3D 包装展示"
+            }
+          },
+          {
+            "src": "assets/ill_08_pkg_box.jpg",
+            "caption": {
+              "en": "06 — Full Box Packaging Die-Line & Print Layout",
+              "zh": "06 — 盲盒外包装完整展开图与印刷排版"
+            }
+          }
         ]
       }
     ]
